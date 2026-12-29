@@ -24,7 +24,7 @@ msgid "It is like ZOOM but simpler, and also a panel."
 msgstr "È come ZOOM ma più semplice e anch'esso è un pannello."
 
 msgid "Running"
-msgstr "Corsa"
+msgstr "In esecuzione"
 
 msgid "Stopped"
 msgstr "Fermato"
